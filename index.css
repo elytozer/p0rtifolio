@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: darkblue;
+    color: aliceblue;
+}
+header {
+    background: purple;
+    color: #333;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.Ft_perfil {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-top: 0px;
+    align-self: flex-end;
+    }
