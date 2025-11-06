@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Índice — Portifólio (Atividades & Pages)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>body{font-family:Inter, sans-serif} .sidebar{width:280px} iframe{width:100%;height:75vh;border:1px solid #e5e7eb}</style>
+</head>
+<body class="bg-gray-100">
+  <div class="max-w-6xl mx-auto p-4">
+    <header class="flex items-center justify-between mb-6">
+      <h1 class="text-2xl font-bold">Índice — Atividades e Pages</h1>
+      <div class="text-sm text-gray-600">Clique em um item para ver no preview ou abra em nova aba</div>
+    </header>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <aside class="col-span-1 bg-white rounded shadow p-4 sidebar">
+        <h2 class="font-semibold mb-2">Atividades</h2>
+        <ul id="links" class="space-y-2 text-sm">
+          <li><button data-href="atividades/termometro.html" class="w-full text-left text-blue-600 hover:underline">Termômetro</button></li>
+          <li><button data-href="atividades/string.html" class="w-full text-left text-blue-600 hover:underline">Comparador de Strings</button></li>
+          <li><button data-href="atividades/pag_log.html" class="w-full text-left text-blue-600 hover:underline">Pag Log (Boas-Vindas)</button></li>
+          <li><button data-href="atividades/nim_int.html" class="w-full text-left text-blue-600 hover:underline">Calculadora Inteiros</button></li>
+          <li><button data-href="atividades/circulo.html" class="w-full text-left text-blue-600 hover:underline">Círculo</button></li>
+          <li><button data-href="atividades/calculadora.html" class="w-full text-left text-blue-600 hover:underline">Calculadora Salário</button></li>
+          <li><button data-href="atividades/bool.html" class="w-full text-left text-blue-600 hover:underline">Bool (Boas-Vindas)</button></li>
+        </ul>
+
+        <h2 class="font-semibold mt-4 mb-2">Pages (Vetores)</h2>
+        <ul class="space-y-2 text-sm">
+          <li><button data-href="pages/vetoresp1.html" class="w-full text-left text-blue-600 hover:underline">Vetoresp1</button></li>
+          <li><button data-href="pages/vetoresp2.html" class="w-full text-left text-blue-600 hover:underline">Vetoresp2</button></li>
+          <li><button data-href="pages/vetoresp3.html" class="w-full text-left text-blue-600 hover:underline">Vetoresp3</button></li>
+          <li><button data-href="pages/vetoresp4.html" class="w-full text-left text-blue-600 hover:underline">Vetoresp4</button></li>
+          <li><button data-href="pages/vetoresp5.html" class="w-full text-left text-blue-600 hover:underline">Vetoresp5</button></li>
+        </ul>
+
+        <div class="mt-6 text-xs text-gray-500">Observação: as páginas serão carregadas em um iframe. Se alguma funcionalidade de JS não funcionar, abra em nova aba (botão ao lado).</div>
+      </aside>
+
+      <section class="col-span-2">
+        <div class="flex items-center gap-3 mb-3">
+          <button id="openNew" class="px-3 py-1 bg-blue-600 text-white rounded text-sm">Abrir em nova aba</button>
+          <button id="reloadFrame" class="px-3 py-1 bg-gray-200 rounded text-sm">Recarregar preview</button>
+          <span id="currentPath" class="text-sm text-gray-600"></span>
+        </div>
+
+        <iframe id="preview" src="" title="preview"></iframe>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    // Inicialização simples: liga cliques dos botões para carregar no iframe
+    document.querySelectorAll('#links button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const href = btn.getAttribute('data-href');
+        const preview = document.getElementById('preview');
+        preview.src = href;
+        document.getElementById('currentPath').innerText = href;
+      });
+    });
+
+    document.getElementById('openNew').addEventListener('click', () => {
+      const src = document.getElementById('preview').src;
+      if (!src) { alert('Selecione uma página no índice primeiro.'); return; }
+      window.open(src, '_blank');
+    });
+
+    document.getElementById('reloadFrame').addEventListener('click', () => {
+      const preview = document.getElementById('preview');
+      preview.src = preview.src; // força reload
+    });
+  </script>
+</body>
+</html>

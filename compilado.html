@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compilado - Todas as Páginas</title>
+  <!-- Tailwind (único include) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: "Inter", sans-serif; }
+    nav a { text-decoration: none; }
+    .section-card { padding-top: 3rem; padding-bottom: 3rem; }
+    .nav-item { display:inline-block; margin-right:0.5rem; }
+  </style>
+</head>
+<body class="bg-gray-100">
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto p-4 flex items-center justify-between">
+      <h1 class="text-xl font-bold">Compilado — Todas as Páginas</h1>
+      <nav class="text-sm">
+        <!-- Links gerados -->
+        <a class="nav-item text-blue-600 hover:underline" href="#termometro">Termômetro</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#string">Strings</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#pag_log">Pag Log</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#nim_int">Num Int</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#circulo">Círculo</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#calculadora">Calculadora</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#bool">Bool</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#vetoresp1">Vetoresp1</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#vetoresp2">Vetoresp2</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#vetoresp3">Vetoresp3</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#vetoresp4">Vetoresp4</a>
+        <a class="nav-item text-blue-600 hover:underline" href="#vetoresp5">Vetoresp5</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto p-4 space-y-12">
+
+    <!-- Termometro -->
+    <section id="termometro" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Conversor de Temperatura</h2>
+      <div class="min-h-screen flex items-center justify-center">
+        <div class="bg-white shadow-xl rounded-lg p-8 w-full max-w-md">
+            <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Conversor de Celsius para Fahrenheit</h1>
+            <div class="space-y-4">
+                <div>
+                    <label for="grausCelsius" class="block text-sm font-bold text-gray-700 mb-2">Temperatura em Celsius (°C):</label>
+                    <input type="number" id="grausCelsius" step="0.1" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Ex: 25.5">
+                </div>
+                <button onclick="converterTemperatura()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded cursor-pointer transition-colors duration-200">Converter para Fahrenheit</button>
+            </div>
+            <div class="mt-6 text-center">
+                <p id="resultado" class="text-xl font-semibold text-gray-800 h-6"></p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- String -->
+    <section id="string" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Comparador de Strings</h2>
+      <div class="min-h-screen flex items-center justify-center">
+        <div class="bg-white shadow-xl rounded-lg p-8 w-full max-w-md">
+            <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Comparador de Strings</h1>
+            <div class="space-y-4">
+                <div>
+                    <label for="string1" class="block text-sm font-bold text-gray-700 mb-2">String 1:</label>
+                    <input type="text" id="string1" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Digite a primeira string">
+                </div>
+                <div>
+                    <label for="string2" class="block text-sm font-bold text-gray-700 mb-2">String 2:</label>
+                    <input type="text" id="string2" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Digite a segunda string">
+                </div>
+                <button onclick="compararStrings()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded cursor-pointer transition-colors duration-200">Comparar</button>
+            </div>
+            <div class="mt-6 text-center">
+                <p id="resultado" class="text-xl font-semibold text-gray-800 h-6"></p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pag Log -->
+    <section id="pag_log" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Boas-Vindas (Pag Log)</h2>
+      <div class="min-h-screen flex items-center justify-center">
+        <div id="cardPrincipal" class="bg-white shadow-xl rounded-lg p-8 w-full max-w-md">
+            <div id="formContainer" class="space-y-4">
+                <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Identifique-se</h1>
+                <div>
+                    <label for="nome" class="block text-sm font-bold text-gray-700 mb-2">Seu Nome:</label>
+                    <input type="text" id="nome" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Digite seu nome completo">
+                </div>
+                <div>
+                    <label for="idade" class="block text-sm font-bold text-gray-700 mb-2">Sua Idade:</label>
+                    <input type="number" id="idade" min="1" step="1" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Digite sua idade">
+                </div>
+                <p id="erroMensagem" class="text-red-500 text-sm text-center"></p>
+                <button onclick="darBoasVindas()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded cursor-pointer transition-colors duration-200">Enviar</button>
+            </div>
+            <div id="mensagemContainer" class="text-center"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Num Int -->
+    <section id="nim_int" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Calculadora Básica (Num Int)</h2>
+      <div class="min-h-screen flex items-center justify-center">
+        <div class="bg-white shadow-xl rounded-lg p-8 w-full max-w-md">
+            <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Calculadora Básica</h1>
+            <div class="space-y-4">
+                <div>
+                    <label for="numero1" class="block text-sm font-bold text-gray-700 mb-2">Número 1 (Inteiro):</label>
+                    <input type="number" id="numero1" step="1" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Digite o primeiro número">
+                </div>
+                <div>
+                    <label for="numero2" class="block text-sm font-bold text-gray-700 mb-2">Número 2 (Inteiro):</label>
+                    <input type="number" id="numero2" step="1" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Digite o segundo número">
+                </div>
+                <button onclick="calcularOperacoes()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded cursor-pointer transition-colors duration-200">Calcular</button>
+            </div>
+            <div id="areaResultados" class="mt-6 space-y-2 text-center">
+                <p id="resultadoSoma" class="text-lg font-semibold text-gray-800 min-h-[1.5rem]"></p>
+                <p id="resultadoSubtracao" class="text-lg font-semibold text-gray-800 min-h-[1.5rem]"></p>
+                <p id="resultadoMultiplicacao" class="text-lg font-semibold text-gray-800 min-h-[1.5rem]"></p>
+                <p id="resultadoDivisao" class="text-lg font-semibold text-gray-800 min-h-[1.5rem]"></p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Circulo -->
+    <section id="circulo" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Calculadora de Círculo</h2>
+      <div class="min-h-screen flex items-center justify-center">
+        <div class="bg-white shadow-xl rounded-lg p-8 w-full max-w-md">
+            <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Calculadora de Círculo</h1>
+            <div class="space-y-4">
+                <div>
+                    <label for="raio" class="block text-sm font-bold text-gray-700 mb-2">Raio do círculo (em unidades):</label>
+                    <input type="number" id="raio" min="0" step="0.1" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Ex: 5.0">
+                </div>
+                <button onclick="calcularCirculo()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded cursor-pointer transition-colors duration-200">Calcular Área e Perímetro</button>
+            </div>
+            <div id="resultado" class="mt-6 space-y-2 text-center">
+                <p id="resultadoArea" class="text-xl font-semibold text-gray-800 h-6"></p>
+                <p id="resultadoPerimetro" class="text-xl font-semibold text-gray-800 h-6"></p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculadora Salario -->
+    <section id="calculadora" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Calculadora de Salário Anual</h2>
+      <div class="min-h-screen flex items-center justify-center">
+        <div class="bg-white shadow-xl rounded-lg p-8 w-full max-w-md">
+            <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Calculadora de Salário Anual</h1>
+            <div class="space-y-4">
+                <div>
+                    <label for="salarioMensal" class="block text-sm font-bold text-gray-700 mb-2">Seu salário mensal (R$):</label>
+                    <input type="number" id="salarioMensal" min="0" step="0.01" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Ex: 3000.00">
+                </div>
+                <div>
+                    <label for="mesesTrabalhados" class="block text-sm font-bold text-gray-700 mb-2">Meses trabalhados no ano:</label>
+                    <input type="number" id="mesesTrabalhados" min="1" max="12" step="1" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Ex: 12">
+                </div>
+                <button onclick="calcularSalarioAnual()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded cursor-pointer transition-colors duration-200">Calcular Salário Anual</button>
+            </div>
+            <div class="mt-6 text-center"><p id="resultado" class="text-xl font-semibold text-gray-800 h-6"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bool (idem pag_log) -->
+    <section id="bool" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Boas-Vindas (Bool)</h2>
+      <div class="min-h-screen flex items-center justify-center">
+        <div id="cardPrincipal_bool" class="bg-white shadow-xl rounded-lg p-8 w-full max-w-md">
+            <div id="formContainer_bool" class="space-y-4">
+                <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Identifique-se</h1>
+                <div>
+                    <label for="nome_bool" class="block text-sm font-bold text-gray-700 mb-2">Seu Nome:</label>
+                    <input type="text" id="nome_bool" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Digite seu nome completo">
+                </div>
+                <div>
+                    <label for="idade_bool" class="block text-sm font-bold text-gray-700 mb-2">Sua Idade:</label>
+                    <input type="number" id="idade_bool" min="1" step="1" class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Digite sua idade">
+                </div>
+                <p id="erroMensagem_bool" class="text-red-500 text-sm text-center"></p>
+                <button id="btn_bool" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded cursor-pointer transition-colors duration-200">Enviar</button>
+            </div>
+            <div id="mensagemContainer_bool" class="text-center"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vetoresp1 -->
+    <section id="vetoresp1" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Vetores - Lab 01</h2>
+      <div class="min-h-screen flex items-center justify-center flex-col p-4">
+        <div class="bg-gray-300 shadow-xl rounded-lg px-8 pt-6 pb-8 mb-4 w-full md:w-3/4 lg:w-1/2 min-h-[75vh]">
+          <h1 class="text-2xl font-extrabold leading-normal my-8 text-center text-gray-800">Lab 01 - Alterando Elementos do Array (push, pop, unshift, shift)</h1>
+          <div class="mb-6">
+            <label for="elemento_v1" class="block text-gray-700 text-sm font-bold mb-2">Digite um valor:</label>
+            <input class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-400 rounded focus:outline-none focus:shadow-outline focus:border-blue-500" type="text" name="elemento" id="elemento_v1" list="emocoes_v1" placeholder="Ex: 'texto' ou '😊'">
+            <datalist id="emocoes_v1">
+              <option value="😊"></option>
+              <option value="🤮"></option>
+              <option value="🥺"></option>
+              <option value="😡"></option>
+              <option value="😱"></option>
+            </datalist>
+          </div>
+          <div>
+            <p class="block text-gray-700 text-sm font-bold mb-3">Selecione uma operação para realizar sobre o array:</p>
+            <div class="flex flex-wrap justify-between gap-3">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer transition-all duration-200" value="push" id="push_v1">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer transition-all duration-200" value="unshift" id="unshift_v1">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer transition-all duration-200" value="shift" id="shift_v1">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer transition-all duration-200" value="pop" id="pop_v1">
+            </div>
+          </div>
+          <p class="mt-10 text-gray-700 text-sm font-bold mb-2">Variável: meuArray</p>
+          <div id="meuArray_v1" class="bg-sky-700 shadow-inner rounded p-3 h-24 flex justify-start items-center flex-nowrap gap-2 overflow-x-auto"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vetoresp2 -->
+    <section id="vetoresp2" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Vetores - Lab 02</h2>
+      <div class="min-h-screen flex items-center justify-center flex-col p-4">
+        <div class="bg-gray-300 shadow-xl rounded-lg px-8 pt-6 pb-8 mb-4 w-full md:w-3/4 lg:w-1/2 min-h-[75vh]">
+          <h1 class="text-2xl font-extrabold leading-normal my-8 text-center text-gray-800">Lab 02 - Reimplementando Push, Pop, Shift e Unshift</h1>
+          <div class="mb-6">
+            <label for="elemento_v2" class="block text-gray-700 text-sm font-bold mb-2">Digite um valor:</label>
+            <input class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-400 rounded focus:outline-none focus:shadow-outline focus:border-blue-500" type="text" name="elemento" id="elemento_v2" list="emocoes_v2" placeholder="Ex: 'texto' ou '😊'">
+            <datalist id="emocoes_v2">
+              <option value="😊"></option>
+              <option value="🤮"></option>
+              <option value="🥺"></option>
+              <option value="😡"></option>
+              <option value="😱"></option>
+            </datalist>
+          </div>
+          <div>
+            <p class="block text-gray-700 text-sm font-bold mb-3">Selecione uma operação para realizar sobre o array:</p>
+            <div class="flex flex-wrap justify-between gap-3">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer transition-all duration-200" value="push" id="push_v2">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer transition-all duration-200" value="unshift" id="unshift_v2">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer transition-all duration-200" value="shift" id="shift_v2">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer transition-all duration-200" value="pop" id="pop_v2">
+            </div>
+          </div>
+          <p class="mt-10 text-gray-700 text-sm font-bold mb-2">Variável: meuArray</p>
+          <div id="meuArray_v2" class="bg-sky-700 shadow-inner rounded p-3 h-24 flex justify-start items-center flex-nowrap gap-2 overflow-x-auto"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vetoresp3 -->
+    <section id="vetoresp3" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Vetores - Lab 03</h2>
+      <div class="min-h-screen flex items-center justify-center flex-col p-4">
+        <div class="bg-gray-300 shadow-xl rounded-lg px-8 pt-6 pb-8 mb-4 w-full md:w-3/4 lg:w-1/2 min-h-[75vh]">
+          <h1 class="text-2xl font-extrabold leading-normal my-8 text-center text-gray-800">Lab 03 - Métodos para Iteração e Transformação</h1>
+          <div class="mb-4 ">
+            <label for="elemento_v3" class="block text-gray-700 text-sm font-bold mb-2">Valor (ou resultado):</label>
+            <div class="flex items-center justify-center ">
+              <input class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-400 rounded focus:outline-none focus:shadow-outline focus:border-blue-500" type="text" name="elemento" id="elemento_v3" list="numeros_v3" placeholder="Resultados do 'find' e 'reduce' aparecerão aqui">
+              <datalist id="numeros_v3">
+                <option value="1"></option>
+                <option value="2"></option>
+                <option value="3"></option>
+                <option value="5"></option>
+              </datalist>
+            </div>
+          </div>
+          <p class="mt-10 text-gray-700 text-sm font-bold mb-2">Veja os dados do seu array</p>
+          <div id="meuArray_v3" class="bg-sky-700 shadow-inner rounded p-3 h-24 flex justify-start items-center flex-nowrap gap-2 overflow-x-auto"></div>
+          <div>
+            <p class="block text-gray-700 text-sm font-bold mb-3 mt-8">Selecione uma operação para transformar o array:</p>
+            <div class="flex flex-wrap justify-start gap-3">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="sort (ordenar)" id="sort_v3">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="filter (> 2)" id="filter_v3">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="map (x 2)" id="map_v3">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="find (== 10)" id="find_v3">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="reduce (soma)" id="reduce_v3">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vetoresp4 -->
+    <section id="vetoresp4" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Vetores - Lab 04</h2>
+      <div class="min-h-screen flex items-center justify-center flex-col p-4">
+        <div class="bg-gray-300 shadow-xl rounded-lg px-8 pt-6 pb-8 mb-4 w-full md:w-3/4 lg:w-2/3 min-h-[75vh]">
+          <h1 class="text-2xl font-extrabold leading-normal my-8 text-center text-gray-800">Lab 04 - Reimplementando Funções com 'for'</h1>
+          <div class="mb-4 ">
+            <label for="elemento_v4" class="block text-gray-700 text-sm font-bold mb-2">Valor (ou resultado):</label>
+            <div class="flex items-center justify-center ">
+              <input class="w-full py-3 px-4 text-gray-700 bg-white border border-gray-400 rounded focus:outline-none focus:shadow-outline focus:border-blue-500" type="text" name="elemento" id="elemento_v4" placeholder="Resultados de 'find', 'reduce' e logs aparecerão aqui" readonly>
+            </div>
+          </div>
+          <p class="mt-10 text-gray-700 text-sm font-bold mb-2">Veja os dados do seu array</p>
+          <div id="meuArray_v4" class="bg-sky-700 shadow-inner rounded p-3 h-24 flex justify-start items-center flex-nowrap gap-2 overflow-x-auto"></div>
+          <div>
+            <p class="block text-gray-700 text-sm font-bold mb-3 mt-8">Selecione uma operação (todas usam loops 'for'):</p>
+            <div class="flex flex-wrap justify-start gap-3">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="dobrarNumeros" id="dobrar_v4">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="filtrarMaioresQueDois" id="filtrar_v4">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="encontrarPrimeiroMaiorQueDois" id="encontrar_v4">
+              <input type="button" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="somarElementos" id="somar_v4">
+              <input type="button" class="bg-amber-500 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="adicionarUm (Modifica)" id="adicionar_v4">
+              <input type="button" class="bg-gray-500 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="logarPares (Console)" id="logar_v4">
+              <input type="button" class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer" value="criarObjetos (Strings)" id="criarobj_v4">
+              <input type="button" class="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline cursor-pointer w-full mt-2" value="Resetar Array (para Números)" id="resetar_v4">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vetoresp5 (vazio) -->
+    <section id="vetoresp5" class="section-card bg-white shadow rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-4">Vetores - Lab 05</h2>
+      <div class="min-h-screen flex items-center justify-center">
+        <div class="bg-white shadow-xl rounded-lg p-8 w-full max-w-md">
+          <p class="text-gray-700">(Nenhum conteúdo disponível)</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Scripts (carregam os JS originais; caminhos ajustados para a raiz 'js/') -->
+  <script src="js/termometro.js"></script>
+  <script src="js/string.js"></script>
+  <script src="js/paglog.js"></script>
+  <script src="js/num_int.js"></script>
+  <script src="js/circulo.js"></script>
+  <script src="js/calculadora.js"></script>
+  <script src="js/bool.js"></script>
+  <script src="js/vetoresp1.js"></script>
+  <script src="js/vetoresp2.js"></script>
+  <script src="js/vetoresp3.js"></script>
+  <script src="js/vetoresp4.js"></script>
+  <!-- vetoresp5 não possui script -->
+
+  <footer class="text-center p-6 text-sm text-gray-600">
+    Gerado automaticamente — abra este arquivo em um navegador para ver todas as páginas juntas.
+  </footer>
+</body>
+</html>

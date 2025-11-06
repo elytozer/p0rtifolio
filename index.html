@@ -1,48 +1,88 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../portifolio/index.css">
+    <title>Portfólio Pessoal</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header class="header">
-        <div class="menu">
-            <a href="index.html">Home</a>
-            <div class="modo_ilumi">
-                <span class="light">☀️</span>
-                <span class="dark">🌙</span>
-            </div>
-        </div>
-        <h1>Portfólio</h1>
-        <img class="Ft_perfil" src="../portifolio/img/Honkai  Star Rail Screenshot 2025.10.19 - 12.38.28.32.png" alt="Ft_perfil">
-    </header>
-    <main class="main">
-            
-        <h2>Projetos</h2>
-            <span class="projeto">
-                <h4>Versus</h4>
-                <a href="../projeto/index.html"><img src="../portifolio/img/" alt="versus game"></a>
-               <details><p>Jogo desenvolvido em JavaScript onde dois times competem entre si.</p></details> 
-                <h4>em breve</h4>
-            </span>
-            <span class="projeto">
-                <h4>em breve</h4>
-        <div class="atividades">
-            <h4>atividades</h4>
-            <span>
-                <a href="../portifolio/atividades/"><img src="" alt="icon_exemplo"></a>
-                <h4>exemplo</h4>
-                <p>descrição</p>
 
-                <a href="../portifolio/atividades/"><img src="" alt="icon_exemplo"></a>
-                <h4>exemplo</h4>
-                <p>descrição</p>
-            </span>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <h2>Elyton</h2>
+            <p>Web Developer</p>
         </div>
+        <ul class="navigation">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">My Skills</a></li>
+            <li><a href="#atividades">Atividades</a></li>
+            <li><a href="#projetos">Projetos</a></li>            
+        </ul>
+        <div class="social-links">
+            <a href="#">ln</a>
+            <a href="#">gh</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <header class="hero-section">
+            <span class="code-snippet top-left">&lt;body&gt;</span>
+            <span class="code-snippet bottom-right">&lt;/&gt;</span>
+
+            <h1>Hi,<br>I'm <span class="name-highlight"></span>,<br>web developer</h1>
+            <p class="subtitle">&lt;p&gt; Front/Back End Developer &lt;/p&gt;</p>
+        </header>
+
+        <section id="about" class="content-section">
+            <h2>About Me</h2>
+            <p style="margin-top: 20px; color: #aaa;">(Esta é a seção "Sobre" de exemplo...)</p>
+        </section>
+
+        <section id="skills" class="content-section">
+            <h2>My Skills</h2>
+            <p style="margin-top: 20px; color: #aaa;">(Esta é a seção "Skills" de exemplo...)</p>
+        </section>
+
+        <section id="atividades" class="content-section">
+            <h2>Atividades</h2>
+            <div class="project-grid">
+                <a href="/portifolio/conectores_Hp_assunto/page_intermed_vetores.html" class="grid-item" target="_blank">
+                    <div class="grid-image-placeholder">Atividade vetores</div>
+                    <h3>Vetores</h3>
+                </a>
+                <a href="#" class="grid-item">
+                    <div class="grid-image-placeholder">[Imagem da Atividade 2]</div>
+                    <h3>Título da Atividade 2</h3>
+                </a>
+                 <a href="#" class="grid-item">
+                    <div class="grid-image-placeholder">[Imagem da Atividade 3]</div>
+                    <h3>Título da Atividade 3</h3>
+                </a>
+            </div>
+        </section>
+
+        <section id="projetos" class="content-section">
+            <h2>Projetos</h2>
+             <div class="project-grid">
+                <a href="[LINK_DO_SEU_PROJETO_AQUI]" class="grid-item" target="_blank">
+                    <div class="grid-image-placeholder">[Imagem do Projeto 1]</div>
+                    <h3>Nome do Projeto 1</h3>
+                </a>
+                <a href="#" class="grid-item">
+                    <div class="grid-image-placeholder">[Imagem do Projeto 2]</div>
+                    <h3>Nome do Projeto 2</h3>
+                </a>
+            </div>
+        </section>
+
+         <section id="work" class="content-section">
+            <h2>Work</h2>
+            <p style="margin-top: 20px; color: #aaa;">(Esta é a seção "Work" de exemplo...)</p>
+        </section>
     </main>
 
-    <script src="../portifolio/index.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

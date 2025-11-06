@@ -1,26 +1,186 @@
-body {
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
+/* --- Configuração Global e Tema --- */
+* {
     margin: 0;
     padding: 0;
-    background-color: darkblue;
-    color: aliceblue;
-}
-header {
-    background: purple;
-    color: #333;
-    padding: 0;
-    margin: 0;
-    text-align: center;
-    position: relative;
-    display: flex;
-    flex-direction: row;
+    box-sizing: border-box;
 }
 
-.Ft_perfil {
-    width: 70px;
-    height: 70px;
-    border-radius: 50%;
-    margin-top: 0px;
-    align-self: flex-end;
-    }
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #111;
+    color: #fff;
+    overflow-x: hidden; /* Impede scroll horizontal */
+}
+
+/* --- Layout da Barra Lateral (Sidebar) --- */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 240px; /* Largura da barra lateral */
+    height: 100vh;
+    background-color: #191919;
+    padding: 30px 20px;
+    border-right: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar-header .logo {
+    font-size: 40px;
+    font-weight: 900;
+    color: #00F2E0; /* Cor ciano do exemplo */
+    background-color: #fff;
+    color: #111;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 5px;
+    margin: 0 auto 10px;
+}
+
+.sidebar-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.sidebar-header p {
+    font-size: 14px;
+    color: #888;
+}
+
+/* Navegação */
+.navigation {
+    list-style: none;
+    flex-grow: 1; /* Empurra os links sociais para baixo */
+}
+
+.navigation li a {
+    display: block;
+    padding: 12px 10px;
+    text-decoration: none;
+    color: #aaa;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.navigation li a:hover,
+.navigation li a.active {
+    color: #fff;
+}
+
+/* Links Sociais */
+.social-links {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+}
+
+.social-links a {
+    color: #888;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #00F2E0;
+}
+
+/* --- Layout do Conteúdo Principal --- */
+.main-content {
+    margin-left: 240px; /* Mesmo valor da largura da sidebar */
+    padding: 50px;
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-section {
+    max-width: 700px;
+}
+
+.hero-section h1 {
+    font-size: 6rem; /* Tamanho bem grande */
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+/* O efeito de cor no nome */
+.hero-section .name-highlight {
+    /* Criamos um gradiente e o usamos como "clip" para o texto */
+    background: linear-gradient(90deg, #00F2E0, #FF005C);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-section .subtitle {
+    font-family: 'Courier New', Courier, monospace;
+    color: #888;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Botão "Ghost" */
+.cta-button {
+    display: inline-block;
+    border: 2px solid #00F2E0;
+    padding: 14px 28px;
+    color: #00F2E0;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #00F2E0;
+    color: #111;
+    box-shadow: 0 0 15px rgba(0, 242, 224, 0.5);
+}
+
+
+/* --- Elementos Extras (do exemplo) --- */
+
+/* Toggle de Som */
+.sound-toggle {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    background: none;
+    border: none;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Snippets de código no fundo */
+.code-snippet {
+    position: absolute;
+    font-family: 'Courier New', Courier, monospace;
+    color: #222; /* Bem escuro */
+    font-size: 1.5rem;
+    z-index: -1;
+    user-select: none;
+}
+.top-left {
+    top: 15%;
+    left: 10%;
+    transform: rotate(-15deg);
+}
+.bottom-right {
+    bottom: 15%;
+    right: 10%;
+    transform: rotate(10deg);
+}
